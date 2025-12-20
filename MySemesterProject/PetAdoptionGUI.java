@@ -11,7 +11,7 @@ public class PetAdoptionGUI {
     // Constructor - now directly opens main window
     public PetAdoptionGUI() {
         petManager = new PetManager();
-        createMainWindow();  // Directly open main window (no splash)
+        createMainWindow();  // Directly open main window
     }
 
     // CREATE MAIN WINDOW
@@ -24,7 +24,7 @@ public class PetAdoptionGUI {
         
         JPanel headerPanel = new JPanel();
         headerPanel.setBackground(new Color(74, 144, 226));
-        headerPanel.setPreferredSize(new Dimension(700, 80));
+        headerPanel.setPreferredSize(new Dimension(0, 100));
         JLabel headerLabel = new JLabel("Pet Adoption Center");
         headerLabel.setFont(new Font("Arial", Font.BOLD, 28));
         headerLabel.setForeground(Color.WHITE);
